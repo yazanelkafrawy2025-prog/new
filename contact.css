@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: lightgray;
+}
+a{
+   text-decoration: none;
+   color: black;
+}
+.active{
+    color: green;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 100px;
+    background-color: white;
+    align-items: center;
+    position: fixed;
+    width: 90%;
+    top: 0;
+}
+ul{
+    display: flex;
+    gap: 20px;
+}
+li{
+    list-style: none;
+}
+.contact-container{
+    border-radius: 10px;
+    background-color: white;
+    margin: 80px auto;
+    width: 500px;
+    height: 300px;
+    padding: 70px;
+}
+.info{
+text-align: center;
+padding: 90px;
+}
+form{
+   display: grid;
+   width: 500px;
+   gap: 20px;
+   border-radius: 10px;
+   margin: auto;
+}
+h1{
+    text-align: center;
+}
+button{
+    width: 150px;
+    height: 50px;
+    font-size: large;
+    background-color: green;
+    color: white;
+    border-radius: 10px;
+    border-color: green;
+}
+input{
+    height: 40px;
+}
